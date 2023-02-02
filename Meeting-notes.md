@@ -2,7 +2,7 @@
    Attendees: Todd A. Anderson, Stuart Archibald, Giorgis Georgakoudis
 
    1) Giorgis - teams working on GPU side.
-   2) Problem with num_teams in separate teams directive.
+   2) Problem with num_teams in separate teams directive.  (Todd fixed this.)
    3) Talked about openmp runtime calls.  The Numba version we are using may be too old...the current code may work for a newer Numba version.  In short term, we can use @lower on cuda/cudaimpl/registry.
    4) Giorgis will be getting the CPU side for target teams working then move on to distribute and parallel for.
    5) More discussion on whether the long-term solution is to outline every region so that we don't need to do variable renaming in Numba which leads to lots of problems.
