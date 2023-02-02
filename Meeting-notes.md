@@ -1,12 +1,13 @@
-1/12/2023
-   Attendees: Todd A. Anderson, Giorgis Georgakoudis, Stuart Archibald
+2/2/2023
+   Attendees: Todd A. Anderson, Stuart Archibald, Giorgis Georgakoudis
 
-   1) Todd is working on adding support for "target teams distribute parallel for" and "target teams distribute parallel for simd".  Some initial version of that should be working in the next couple days.
-   2) To represent those in the LLVM IR directives, we can 1) make the main directive as DIR.OMP.TARGET but then have QUAL.OMP.TEAMS, QUAL.OMP.DISTRIBUTE, QUAL.OMP.PARALLEL.LOOP, QUAL.OMP.SIMD or 2) create a new directive DIR.OMP.TARGET.TEAMS.DISTRIBUTE.PARALLEL.LOOP.SIMD.  Giorgis is fine with either for now and #2 seems to match the structure of the code better at the moment so that is what we are going forward with.
-   3) Todd is extracting the loop processing code that does the bottom increment and handles last private so that we can use the same code for "for", "parallel for" and all target variants that include "parallel for".
-   4) We decided that for now Giorgis would try to do the code manipulation to add the outer chunking loop necessary to implement "distribute".
-   5) Todd mentioned that he would try to get the Intel product team that would eventually maintain this in open source to engage early and as a first step add their Numba spirv backend and compile the outlined target functions using that backend to allow us to target multiple accelerator architectures.
-   6) Stuart mentioned Tardis supernova and stumpy as two projects that might be interested in engaging with our target work early.
+   1) Giorgis - teams working on GPU side.
+   2) Problem with num_teams in separate teams directive.
+   3) Talked about openmp runtime calls.  The Numba version we are using may be too old...the current code may work for a newer Numba version.  In short term, we can use @lower on cuda/cudaimpl/registry.
+   4) Giorgis will be getting the CPU side for target teams working then move on to distribute and parallel for.
+   5) More discussion on whether the long-term solution is to outline every region so that we don't need to do variable renaming in Numba which leads to lots of problems.
+   6) Todd will try to turn off the renaming and turn off Numba's constant value propagation.  Can Stuart tell Todd where that is easily?
+   7) Todd to create new target context with new minimal call convention that doesn't have the single parameter ret.  That will be used for device(1) so that LLVM better handles the offloaded function.
 
 1/26/2023
    Attendees: Todd A. Anderson, Giorgis Georgakoudis, Stuart Archibald
@@ -22,3 +23,14 @@ function = types.ExternalFunction('omp_get_num_threads', types.intp())
 
 [9:55 AM] stuart (Guest)
 @overload(omp_get_num_threads)def ol():   def impl():      return function()    return impl
+
+1/12/2023
+   Attendees: Todd A. Anderson, Giorgis Georgakoudis, Stuart Archibald
+
+   1) Todd is working on adding support for "target teams distribute parallel for" and "target teams distribute parallel for simd".  Some initial version of that should be working in the next couple days.
+   2) To represent those in the LLVM IR directives, we can 1) make the main directive as DIR.OMP.TARGET but then have QUAL.OMP.TEAMS, QUAL.OMP.DISTRIBUTE, QUAL.OMP.PARALLEL.LOOP, QUAL.OMP.SIMD or 2) create a new directive DIR.OMP.TARGET.TEAMS.DISTRIBUTE.PARALLEL.LOOP.SIMD.  Giorgis is fine with either for now and #2 seems to match the structure of the code better at the moment so that is what we are going forward with.
+   3) Todd is extracting the loop processing code that does the bottom increment and handles last private so that we can use the same code for "for", "parallel for" and all target variants that include "parallel for".
+   4) We decided that for now Giorgis would try to do the code manipulation to add the outer chunking loop necessary to implement "distribute".
+   5) Todd mentioned that he would try to get the Intel product team that would eventually maintain this in open source to engage early and as a first step add their Numba spirv backend and compile the outlined target functions using that backend to allow us to target multiple accelerator architectures.
+   6) Stuart mentioned Tardis supernova and stumpy as two projects that might be interested in engaging with our target work early.
+
