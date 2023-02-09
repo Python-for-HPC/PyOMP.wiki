@@ -1,3 +1,10 @@
+2/9/2023
+   Attendees: Todd A. Anderson, Stuart Archibald, Giorgis Georgakoudis
+
+   1) Make sure default DSA for teams is shared.
+   2) Problem with changing a to arg.a so that sharing works correctly on GPU is likely that the code copy isn't deep enough and renaming in the outlined_ir effects the original ir.
+   3) Todd needs to use minimal call convention on CPU-side as well.
+
 2/2/2023
    Attendees: Todd A. Anderson, Stuart Archibald, Giorgis Georgakoudis
 
