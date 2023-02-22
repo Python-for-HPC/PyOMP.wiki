@@ -10,6 +10,7 @@
    7) What is relationship between spirv uniform GPU backend and openmp target runtime?
 
 `for i in range(3):
+
     with self.subTest(f'somename {i} '):
         @njit
         def foo():
