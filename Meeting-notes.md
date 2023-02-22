@@ -1,3 +1,22 @@
+2/21/2023
+   Attendees: Todd A. Anderson, Stuart Archibald, Giorgis Georgakoudis
+
+   1) Look at subTest in the tests directory for how to test device(0) and device(1) without code duplication.
+   2) Todd gave update on changes.
+   3) Giorgis to send all target examples to Todd who will add to his own and send to Daniel.
+   4) Users try private first, then reductions, and if that can't work then fall back to shared vars with critical regions or atomics.  Do we support atomics at this point?
+   5) Daniel to see if caching works for openmp functions both for non-target and target.
+   6) Is Intel generating an openmp target runtime for Intel GPUs?
+   7) What is relationship between spirv uniform GPU backend and openmp target runtime?
+
+for i in range(3):
+    with self.subTest(f'somename {i} '):
+        @njit
+        def foo():
+            device = i
+        foo.compile(())
+        foo.inspect_types()
+
 2/9/2023
    Attendees: Todd A. Anderson, Stuart Archibald, Giorgis Georgakoudis
 
