@@ -1,3 +1,7 @@
+Notes between meetings 4/10/2023
+    1) After we get the big combined target directive and the pi_task example working then we'll do a release.
+    2) After that, we will make the LLVM pass into a plugin and then we can use Numba's llvmdev build and just have the LLVM pass plugin in llvmlite.
+
 4/4/2023
    Attendees: Todd A. Anderson, Tim Mattson, Giorgis Georgakoudis, Stewart Archibald, Daniel Anderson
 
