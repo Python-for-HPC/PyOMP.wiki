@@ -1,3 +1,14 @@
+4/18/2023
+    Attendees: Todd A. Anderson, Giorgis Georgakoudis, Daniel Anderson
+
+    1) Giorgis ran a bunch of test with big-ugly directive.
+       a) openmp for directive with reduction - fixed
+       b) nested parallel for test_openmp.py::2000 - inner parallel for index variable omp_iv1 is shared instead of private. omp_ub1 is shared but should be firstprivate.
+       c) pi_task - problem is unlisted vars should be firstpriavte for task but is becoming shared.
+    2) How to convey how to copy object to firstprivate.
+    3) Stuart mentioned decorator on test functions to run isolated in a test process.  Patch #8239.  Remove `@needs_subprocess` from Test class then add in #8239 
+    4) Giorgis will create a document discussing the options for firstprivate variables with respect to reference counting and we'll distribute it to Siu and ask him to attend a future meeting to discuss.
+
 4/11/2023
     Attendees: Todd A. Anderson, Giorgis Georgakoudis, Daniel Anderson
 
