@@ -1,3 +1,8 @@
+4/25/2023
+    Attendees: Todd A. Anderson, Stuart Archibald, Siu Kwan Lam
+
+    1) More discussion of object lifetimes.
+
 4/18/2023
     Attendees: Todd A. Anderson, Giorgis Georgakoudis, Daniel Anderson
 
@@ -23,7 +28,7 @@ Notes between meetings 4/10/2023
     2) After that, we will make the LLVM pass into a plugin and then we can use Numba's llvmdev build and just have the LLVM pass plugin in llvmlite.
 
 4/4/2023
-   Attendees: Todd A. Anderson, Tim Mattson, Giorgis Georgakoudis, Stewart Archibald, Daniel Anderson
+   Attendees: Todd A. Anderson, Tim Mattson, Giorgis Georgakoudis, Stuart Archibald, Daniel Anderson
 
     1) Lots of discussion around difference between C and Python arrays and how those interact with implicit behavior in target regions.  We are going to see if at runtime openmp will generate an error if you have a target region where there is a map(tofrom:...) and the mapped array(s) already exist within the data environment from a previous target enter data directive.  The main proposal seems to be that if there is a tofrom generated for a target region implicitly by the pyomp frontend and the arrays have already been mapped then it is a no-op.  There is some question as to how to get this behavior whether with options: 1) modify openmp runtime (bad!), 2) have pyomp runtime that wraps the openmp runtime, or 3) just do the checks in code generation (most likely approach).
     2) Todd to make "target teams loop" alias to "target teams distribute parallel for simd".
