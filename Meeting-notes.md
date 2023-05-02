@@ -1,5 +1,18 @@
+5/2/2023
+    Attendees: Todd A. Anderson, Stuart Archibald, Giorgis
+
+    1) Use "conda build config" file to get matrix of Python and numpy versions.
+       - Python 3.8 and 3.9.  numpy 1.17 - 1.21      numba.readthedocs.io/en/stable/user/installing.html#version-support-information
+    2) cfunc_wrapper has right signature.
+    3) For next version:
+       - Update to latest Numba.
+       - Get rid of privatization.
+    4) Make sure that llvmdev conda build is building openmp runtime.
+    5) Talk with Stan about legalities of having a package named Numba in a different channel.
+    6) Make Python-for-HPC channel on anaconda?
+
 4/25/2023
-    Attendees: Todd A. Anderson, Stuart Archibald, Siu Kwan Lam
+    Attendees: Todd A. Anderson, Stuart Archibald, Siu Kwan Lam, Giorgis
 
     1) More discussion of object lifetimes.
 
