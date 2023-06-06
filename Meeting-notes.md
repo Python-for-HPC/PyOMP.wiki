@@ -1,3 +1,16 @@
+6/6/2023
+    Attendees: Todd A. Anderson, Giorgis
+
+    1) Giorgis fixed the bug in new version of the code in two ways.
+       a) Making var introduced by new openmp ir builder as private (previously thought it was shared but it isn't).
+       b) Using custom outliner...will be the default approach.
+    2) TODOs
+       a) Check target functionality on Windows.
+       b) Do a diff of pyomp versus Numba and report on the changes.
+       c) Do a diff of the llvmlite changes that pyomp we're carrying.
+    3) Ask Andre for time estimate on totally isolated LLVM passes.
+    4) Need more PyOMP documentation.
+
 5/2/2023
     Attendees: Todd A. Anderson, Stuart Archibald, Giorgis
 
