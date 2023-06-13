@@ -1,3 +1,23 @@
+6/13/2023
+    Attendees: Todd A. Anderson, Giorgis, Stuart
+
+    1) Numba changes review.
+       a) Tuple typing should be handled in Numba related to call convention.
+       b) find_top_level_loops create patch
+       c) uninstall_registry - probably try to be additive.  implement a new approach
+       d) itercount - use intrinsic in function that looks inside range object  base 708
+       e) optimize_final_module revert change
+       f) run static constructors upstream
+       g) add_intrinsics_openmp_pass - Andre's approach
+       h) initialize_all_targets - move this to some openmp run once location
+       i) parent_state addition to many compilation routines - Stuart will think about
+       j) WithLifting - Todd will try in original location to see if it works now...if not then discussion
+       k) excinfo should start with a period in generated LLVM
+       l) enable_ssa - Todd will try without that option turned on
+       m) cpointer arg types - Stuart will think on how to do this without major Numba replacement.
+
+   Ran out of time...to be continued next week.
+
 6/6/2023
     Attendees: Todd A. Anderson, Giorgis
 
