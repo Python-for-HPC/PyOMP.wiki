@@ -144,3 +144,12 @@ function = types.ExternalFunction('omp_get_num_threads', types.intp())
    5) Todd mentioned that he would try to get the Intel product team that would eventually maintain this in open source to engage early and as a first step add their Numba spirv backend and compile the outlined target functions using that backend to allow us to target multiple accelerator architectures.
    6) Stuart mentioned Tardis supernova and stumpy as two projects that might be interested in engaging with our target work early.
 
+12/5/2023
+  Attendes: Todd, Giorgis, Tim Mattson
+
+  1) Giorgis created Linux docket containers for armv8: one that is a development environment and another that is a Jupyter notebook. (armv8 on Macs and Nvidia Grace).
+  2) We need additional containers for x64 with GPU support.
+  3) Giorgis did internal linkage for omp globals and that fixed the linking issue.  Todd to go back to cfd application now that that bug is fixed.
+  4) Discussion of available hardware for doing pyomp demo with GPU support.
+  5) Tim: "SC paper would be great" but its competitive.  Tutorial there would also be nice but again very competitive.  SciPy another possibility.  eScience another possible venue.  Plan on SC paper for April.
+  6) We know that caching is broken for GPU codes.
