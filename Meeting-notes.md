@@ -1,3 +1,13 @@
+4/9/2024
+    Attendees: Todd, Giorgis, Stuart, Tim
+
+    1) Just finished supercomputing paper.
+    2) Talked about using os.which to find llvm-config and then use that to find location of bin directories.
+    3) Talked about how to use conda-forge for building for all the platforms.  Would have to change packages names...too much trouble.
+    4) Could use the CI system that runs on different platforms to do the building.
+    5) Put our scripts in pyomp repo.  Even better would be to switch to using conda-build only and updating the build scripts in those conda recipes.
+    6) Still have problem with conda-build and llvm openmp-runtime build using the clang that was just built.
+
 6/13/2023
     Attendees: Todd A. Anderson, Giorgis, Stuart
 
