@@ -1,3 +1,8 @@
+5/14/2024
+    Attendees: Todd, Giorgis
+
+    Still trying to find time to work on conda packaging (Giorgis) and looking into differences between C and PyOMP for CFD (Todd).
+
 4/9/2024
     Attendees: Todd, Giorgis, Stuart, Tim
 
