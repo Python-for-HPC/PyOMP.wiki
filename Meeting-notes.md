@@ -4,12 +4,42 @@
 - Updates on tutorial slides
 - Demo video presentation
 - Presenters for the workshop and tutorial
+- PyOMP Release 
+- Next dev
+  - AMD GPU
+  - Update llvmlite/numba
 
 ### Attendees
-Tim, Todd, Giorgis
+Tim, Todd, Stuart, Giorgis
 
 ### Minutes
+- [Action] Giorgis will create a short demo video
+  - Intro to PyOMP
+  - PyOMP installation
+  - Alternative ways to try (binder, containers)
+  - Hello world (parallel)
+  - Vector addition (CPU)
+  - Vector addition (GPU)
 
+- [Tutorial] Tim will present the tutorial, Todd & Giorgis answer questions
+
+- [Action] Todd & Giorgis create slides for workshop presentation
+
+- [Action] Giorgis email HPPS workshop chairs for the presentation time slot and presentation requirements
+
+- [Action] Giorgis provide comments and release the lock on tutorial slides
+  - Default handling of data
+  - Map/target data clauses
+
+- Release 0.1.1 ~next week
+
+- AMDGPU: https://github.com/ROCm/numba-hip
+
+- Update llvmlite/numba: wait for bump to newer LLVM version
+
+
+
+---
 5/14/2024
     Attendees: Todd, Giorgis
 
