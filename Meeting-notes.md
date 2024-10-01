@@ -37,26 +37,30 @@ Tim, Todd, Stuart, Giorgis
 
 - Update llvmlite/numba: wait for bump to newer LLVM version
 
+---
 
+## 5/14/2024
+
+Attendees: Todd, Giorgis
+
+Still trying to find time to work on conda packaging (Giorgis) and looking into differences between C and PyOMP for CFD (Todd).
 
 ---
-5/14/2024
-    Attendees: Todd, Giorgis
 
-    Still trying to find time to work on conda packaging (Giorgis) and looking into differences between C and PyOMP for CFD (Todd).
+## 4/9/2024
+Attendees: Todd, Giorgis, Stuart, Tim
 
-4/9/2024
-    Attendees: Todd, Giorgis, Stuart, Tim
+1) Just finished supercomputing paper.
+2) Talked about using os.which to find llvm-config and then use that to find location of bin directories.
+3) Talked about how to use conda-forge for building for all the platforms.  Would have to change packages names...too much trouble.
+4) Could use the CI system that runs on different platforms to do the building.
+5) Put our scripts in pyomp repo.  Even better would be to switch to using conda-build only and updating the build scripts in those conda recipes.
+6) Still have problem with conda-build and llvm openmp-runtime build using the clang that was just built.
 
-    1) Just finished supercomputing paper.
-    2) Talked about using os.which to find llvm-config and then use that to find location of bin directories.
-    3) Talked about how to use conda-forge for building for all the platforms.  Would have to change packages names...too much trouble.
-    4) Could use the CI system that runs on different platforms to do the building.
-    5) Put our scripts in pyomp repo.  Even better would be to switch to using conda-build only and updating the build scripts in those conda recipes.
-    6) Still have problem with conda-build and llvm openmp-runtime build using the clang that was just built.
+---
 
-6/13/2023
-    Attendees: Todd A. Anderson, Giorgis, Stuart
+## 6/13/2023
+Attendees: Todd A. Anderson, Giorgis, Stuart
 
     1) Numba changes review.
        a) Tuple typing should be handled in Numba related to call convention.
@@ -74,8 +78,9 @@ Tim, Todd, Stuart, Giorgis
        m) cpointer arg types - Stuart will think on how to do this without major Numba replacement.
 
    Ran out of time...to be continued next week.
+--
 
-6/6/2023
+## 6/6/2023
     Attendees: Todd A. Anderson, Giorgis
 
     1) Giorgis fixed the bug in new version of the code in two ways.
@@ -87,8 +92,9 @@ Tim, Todd, Stuart, Giorgis
        c) Do a diff of the llvmlite changes that pyomp we're carrying.
     3) Ask Andre for time estimate on totally isolated LLVM passes.
     4) Need more PyOMP documentation.
+--
 
-5/2/2023
+## 5/2/2023
     Attendees: Todd A. Anderson, Stuart Archibald, Giorgis
 
     1) Use "conda build config" file to get matrix of Python and numpy versions.
@@ -100,13 +106,15 @@ Tim, Todd, Stuart, Giorgis
     4) Make sure that llvmdev conda build is building openmp runtime.
     5) Talk with Stan about legalities of having a package named Numba in a different channel.
     6) Make Python-for-HPC channel on anaconda?
+--
 
-4/25/2023
+## 4/25/2023
     Attendees: Todd A. Anderson, Stuart Archibald, Siu Kwan Lam, Giorgis
 
     1) More discussion of object lifetimes.
+--
 
-4/18/2023
+## 4/18/2023
     Attendees: Todd A. Anderson, Giorgis Georgakoudis, Daniel Anderson
 
     1) Giorgis ran a bunch of test with big-ugly directive.
@@ -116,28 +124,30 @@ Tim, Todd, Stuart, Giorgis
     2) How to convey how to copy object to firstprivate.
     3) Stuart mentioned decorator on test functions to run isolated in a test process.  Patch #8239.  Remove `@needs_subprocess` from Test class then add in #8239 
     4) Giorgis will create a document discussing the options for firstprivate variables with respect to reference counting and we'll distribute it to Siu and ask him to attend a future meeting to discuss.
+--
 
-4/11/2023
+## 4/11/2023
     Attendees: Todd A. Anderson, Giorgis Georgakoudis, Daniel Anderson
 
     1) Todd gave update on target_data_nested test.  Had to create TypingAssign Numba IR node that does typing like a regular assignment but doesn't generate any executable code.  Added code for slice copying to the IR copying code.  Fixed the test so that all the arrays are integer arrays which gets rid of lowering error.  Now is giving error because the index variable inside the region is identified as an output and is therefore added to the signature when it shouldn't be.
     2) Giorgis gave an update on the big ugly directive support.  Needed to add back in omp_lb code the way it was before to support code generation for the distribute clause.
     3) We'll go with the current approach and do a release after big ugly directive and pi task are working.
     4) For next release, we're going to try to get rid of variable privatization.  After the meeting, Todd had a thought that the STRUCT-based approach that we use for target map might not work for firstprivate on the CPU side.  You could try to copy an array firstprivate struct and then duplicate the data pointer but then array decref would all be operating on the same meminfo structure and is going to get really confused when the reference count tries to go negative by the number of openmp threads.
-
+--
 
 Notes between meetings 4/10/2023
     1) After we get the big combined target directive and the pi_task example working then we'll do a release.
     2) After that, we will make the LLVM pass into a plugin and then we can use Numba's llvmdev build and just have the LLVM pass plugin in llvmlite.
+--
 
-4/4/2023
+## 4/4/2023
    Attendees: Todd A. Anderson, Tim Mattson, Giorgis Georgakoudis, Stuart Archibald, Daniel Anderson
 
     1) Lots of discussion around difference between C and Python arrays and how those interact with implicit behavior in target regions.  We are going to see if at runtime openmp will generate an error if you have a target region where there is a map(tofrom:...) and the mapped array(s) already exist within the data environment from a previous target enter data directive.  The main proposal seems to be that if there is a tofrom generated for a target region implicitly by the pyomp frontend and the arrays have already been mapped then it is a no-op.  There is some question as to how to get this behavior whether with options: 1) modify openmp runtime (bad!), 2) have pyomp runtime that wraps the openmp runtime, or 3) just do the checks in code generation (most likely approach).
     2) Todd to make "target teams loop" alias to "target teams distribute parallel for simd".
+--
 
-
-2/21/2023
+## 2/21/2023
    Attendees: Todd A. Anderson, Stuart Archibald, Giorgis Georgakoudis
 
    1) Look at subTest in the tests directory for how to test device(0) and device(1) without code duplication.
@@ -157,15 +167,17 @@ Notes between meetings 4/10/2023
             foo.compile(())
             foo.inspect_types()
 `
+--
 
-2/9/2023
+## 2/9/2023
    Attendees: Todd A. Anderson, Stuart Archibald, Giorgis Georgakoudis
 
    1) Make sure default DSA for teams is shared.
    2) Problem with changing a to arg.a so that sharing works correctly on GPU is likely that the code copy isn't deep enough and renaming in the outlined_ir effects the original ir.
    3) Todd needs to use minimal call convention on CPU-side as well.
+--
 
-2/2/2023
+## 2/2/2023
    Attendees: Todd A. Anderson, Stuart Archibald, Giorgis Georgakoudis
 
    1) Giorgis - teams working on GPU side.
@@ -190,8 +202,9 @@ function = types.ExternalFunction('omp_get_num_threads', types.intp())
 
 [9:55 AM] stuart (Guest)
 @overload(omp_get_num_threads)def ol():   def impl():      return function()    return impl
+--
 
-1/12/2023
+## 1/12/2023
    Attendees: Todd A. Anderson, Giorgis Georgakoudis, Stuart Archibald
 
    1) Todd is working on adding support for "target teams distribute parallel for" and "target teams distribute parallel for simd".  Some initial version of that should be working in the next couple days.
@@ -200,8 +213,9 @@ function = types.ExternalFunction('omp_get_num_threads', types.intp())
    4) We decided that for now Giorgis would try to do the code manipulation to add the outer chunking loop necessary to implement "distribute".
    5) Todd mentioned that he would try to get the Intel product team that would eventually maintain this in open source to engage early and as a first step add their Numba spirv backend and compile the outlined target functions using that backend to allow us to target multiple accelerator architectures.
    6) Stuart mentioned Tardis supernova and stumpy as two projects that might be interested in engaging with our target work early.
+--
 
-12/5/2023
+## 12/5/2023
   Attendes: Todd, Giorgis, Tim Mattson
 
   1) Giorgis created Linux docket containers for armv8: one that is a development environment and another that is a Jupyter notebook. (armv8 on Macs and Nvidia Grace).
