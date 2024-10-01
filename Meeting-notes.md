@@ -1,3 +1,15 @@
+## 10/01/2024
+
+### Agenda
+- Updates on tutorial slides
+- Demo video presentation
+- Presenters for the workshop and tutorial
+
+### Attendees
+Tim, Todd, Giorgis
+
+### Minutes
+
 5/14/2024
     Attendees: Todd, Giorgis
 
