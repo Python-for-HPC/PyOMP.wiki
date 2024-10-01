@@ -1,5 +1,8 @@
 ## 10/01/2024
 
+### Attendees
+Tim, Todd, Stuart, Giorgis
+
 ### Agenda
 - Updates on tutorial slides
 - Demo video presentation
@@ -8,9 +11,6 @@
 - Next dev
   - AMD GPU
   - Update llvmlite/numba
-
-### Attendees
-Tim, Todd, Stuart, Giorgis
 
 ### Minutes
 - [Action] Giorgis will create a short demo video
