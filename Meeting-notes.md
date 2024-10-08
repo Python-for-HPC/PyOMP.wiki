@@ -1,3 +1,16 @@
+## 10/08/2024
+
+### Attendees
+
+### Agenda
+
+### Minutes
+
+### Pending
+- [Action] Giorgis will create a short demo video
+- [Action] Todd & Giorgis create slides for workshop presentation
+- [Action] Giorgis email HPPS workshop chairs for the presentation time slot and presentation requirements
+
 ## 10/01/2024
 
 ### Attendees
