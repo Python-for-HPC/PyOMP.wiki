@@ -1,6 +1,7 @@
 ## 10/08/2024
 
 ### Attendees
+Todd, Stuart, Giorgis
 
 ### Agenda
 - Tim's question on implicit data movement
