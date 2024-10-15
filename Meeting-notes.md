@@ -1,22 +1,23 @@
 ## 10/15/2024
 
 ### Attendees
+Todd, Stuart, Giorgis
 
 ### Agenda
+- Tim's slides
+- Caching
 
 ### Minutes
+- Caching works with non-target regions, problem with target regions. We are introducing something unpicklable in the code.
 
 ### Pending
 
 #### Priority 1
-- ~~[Action] Giorgis will create a short demo video~~
 - [Action] Todd & Giorgis create slides for workshop presentation
-- ~~[Action] Giorgis, Todd Numba's create topic on discourse (showcase category)~~
-- ~~[Action] Email Tim about the slides and data movement issues and ping on adding PyOMP to the openmp webside, how is he going to show code running?~~
-- ~~[Action] Todd will create a branch to test slicing of arrays and comm. with Giorgis~~
-- [Action] Giorgis, Todd, Tim, Involve more NERSC people and find one user from it
+- [Action] Todd works on resolving caching issues for target regions
 
 #### Priority 2
+- [Action] Giorgis, Todd, Tim, Involve more NERSC people and find one user from it
 - [Action] Todd, Giorgis Create numba openmp caching tests
 - [Action] Todd look at used OpenMP HeCBench directives to see what we support and what we don't
 - [Action] Giorgis email HPPS workshop chairs for the presentation time slot and presentation requirements
