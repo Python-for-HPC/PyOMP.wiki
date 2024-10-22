@@ -1,3 +1,20 @@
+## 10/22/2024
+
+### Attendees
+Todd, Stuart, Giorgis
+
+### Agenda
+- Tim's slides
+- pypi pyomp package
+
+### Minutes
+- [DONE] Todd give access to Giorgis to the pypi package page
+- [TODO] Create a wheel package for PyOMP, look at how Numba does it
+  - There may be naming issues with wheel packaging
+- Caching
+  - CPU side works, GPU doesn't
+- [ACTION] Giorgis send email to Tim replying Tim's comments
+
 ## 10/15/2024
 
 ### Attendees
