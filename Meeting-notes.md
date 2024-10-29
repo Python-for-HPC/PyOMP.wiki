@@ -1,3 +1,22 @@
+## 10/29/2024
+
+### Attendees
+Todd, Tim, Stuart, Giorgis
+
+### Agenda
+- Publish Zenodo video and abstract on overleaf
+- Tim bug with reduction mul
+- Tim bug with pi loop making x shared
+- Todd's PRs (fix caching, slicing)
+
+### Minutes
+- Giorgis created the Zenodo, ready to ship
+- Giorgis updated the abstract for acks and links
+- Reduction mul works on Giorgis, not on Tim
+- Todd will help in a consulting capacity
+- [ACTION] Todd, Giorgis, Tim Define when a variable becomes automatically private/shared rigorously
+- [ACTION] Giorgis review the PRs in numbawithopenmp
+
 ## 10/22/2024
 
 ### Attendees
@@ -14,6 +33,7 @@ Todd, Stuart, Giorgis
 - Caching
   - CPU side works, GPU doesn't
 - [ACTION] Giorgis send email to Tim replying Tim's comments
+
 
 ## 10/15/2024
 
