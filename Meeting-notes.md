@@ -20,10 +20,10 @@ foo = <sth3>
 ```
 
 - Auto-privatization: 
- - "If a variable is defined/assigned within an openmp region and it is not used or defined after the region, then it is private" DOESN'T WORK FOR ABOVE SNIPPET
- - TO DO: "If a variable used inside a parallel region is read or written outside the parallel region, then it is shared"
- - CURRENT IMPL: "If a value written to a variable could be read inside a parallel region then that variable will be shared, if a value written to a variable inside a parallel region could be read following the parallel region the variable will be shared. In all other cases it will be private."
- - [ACTION] Giorgis enumerate all possibilities (<18) and map definition and simplify
+   - "If a variable is defined/assigned within an openmp region and it is not used or defined after the region, then it is private" DOESN'T WORK FOR ABOVE SNIPPET
+   - TO DO: "If a variable used inside a parallel region is read or written outside the parallel region, then it is shared"
+   - CURRENT IMPL: "If a value written to a variable could be read inside a parallel region then that variable will be shared, if a value written to a variable inside a parallel region could be read following the parallel region the variable will be shared. In all other cases it will be private."
+   - [ACTION] Giorgis enumerate all possibilities (<18) and map definition and simplify
 - [ACTION] Giorgis mail Tim on bugs
 - [ACTION] Giorgis merge Todd's PRs and release PyOMP 0.1.2
 - [ACTION] Giorgis create and share short slides for the SC'24 workshop
