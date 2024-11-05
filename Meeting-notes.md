@@ -1,3 +1,16 @@
+## 11/25/2024
+
+### Attendees
+Giorgis
+
+### Agenda
+- Discuss variable auto-privatization
+- Check whether Tim has fixed bugs (reduction mul, reproduce x shared expected data race)
+- Check on Todd's PRs (slicing, fix caching)
+
+### Minutes
+- Auto-privatization: "If a variable is defined/assigned within an openmp region and is not used after the region, then it is private"
+
 ## 10/29/2024
 
 ### Attendees
