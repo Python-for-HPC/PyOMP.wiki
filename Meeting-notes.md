@@ -9,7 +9,7 @@ Giorgis
 - Check on Todd's PRs (slicing, fix caching)
 
 ### Minutes
-- Auto-privatization: "If a variable is defined/assigned within an openmp region and is not used after the region, then it is private"
+- Auto-privatization: "If a variable is defined/assigned within an openmp region and it is not used after the region, then it is private"
 
 ## 10/29/2024
 
