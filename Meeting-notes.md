@@ -5,6 +5,8 @@ Todd, Stuart, Bronis, Giorgis
 
 ### Agenda
 - Recap on SC24 and PyOMP
+- Release for non-constant step support in parallel for range
+- Next technical task for PyOMP
 
 ### Minutes
 - Todd suggests to create a nightly/merge build
