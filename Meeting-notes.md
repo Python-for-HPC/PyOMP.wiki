@@ -1,3 +1,20 @@
+## 11/26/2024
+
+### Attendees
+Todd, Stuart, Bronis, Giorgis
+
+### Agenda
+- Recap on SC24 and PyOMP
+
+### Minutes
+- Todd suggests to create a nightly/merge build
+- Stuart will disseminate Proteus to numba maintainers, Giorgis is open to discuss
+- [ACTION] Giorgis will Release 0.1.3 with update for numbawithopenmp
+- [ACTION] Giorgis find out what is the diff between the upstream Numba and our fork
+  - Use upstream numba but our version of llvmlite
+  - 3.10+ in most recent numba 0.61
+- [ACTION] Giorgis work with numba-cuda, numba-hip for pyomp
+
 ## 11/05/2024
 
 ### Attendees
