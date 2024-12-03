@@ -1,7 +1,7 @@
 ## 12/03/2024
 
 ### Attendees
-Giorgis
+Todd, Giorgis
 
 ### Agenda
 - Release 0.1.3
@@ -10,7 +10,15 @@ Giorgis
   - llvmliteWithOpenmp / llvmlite => llvmlite-pyomp
 
 ### Minutes
-
+- Release is reviewed, ready to deploy
+- Rename is thumbs up
+- [ACTION] Giorgis make PyOMP an extension
+  - Follow-up with diff, look at numba-cuda and numba-hip extensions
+  - Discuss with Stuart and Todd to see if interface needs upstreaming or work around it
+  - Refactor numba-pyomp to make it an extension
+  - Todd remembers around 30-40 changes in Numba upstream, changes for exceptions
+- Giorgis will IM review slides for presentation of Proteus for recording
+- Giorgis cancel Holiday meetings in the calendar
 
 ## 11/26/2024
 
