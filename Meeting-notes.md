@@ -5,6 +5,9 @@ Giorgis
 
 ### Agenda
 - Release 0.1.3
+- Repo/package rename
+  - numbaWithOpenmp / numba => numba-pyomp
+  - llvmliteWithOpenmp / llvmlite => llvmlite-pyomp
 
 ### Minutes
 
