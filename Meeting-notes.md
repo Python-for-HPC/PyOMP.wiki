@@ -1,3 +1,14 @@
+## 12/03/2024
+
+### Attendees
+Giorgis
+
+### Agenda
+- Release 0.1.3
+
+### Minutes
+
+
 ## 11/26/2024
 
 ### Attendees
