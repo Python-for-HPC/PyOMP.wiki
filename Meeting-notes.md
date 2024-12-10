@@ -1,3 +1,14 @@
+## 12/10/2024
+
+### Attendees
+Todd, Stuart, Giorgis
+
+### Agenda
+- Free discussion
+
+### Minutes
+- [ACTION] Giorgis Set up the meeting on Proteus JIT compilation
+
 ## 12/03/2024
 
 ### Attendees
