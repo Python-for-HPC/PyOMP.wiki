@@ -1,3 +1,19 @@
+## 12/17/2024
+
+### Attendees
+Todd, Stuart, Giorgis
+
+### Agenda
+- Meeting on Proteus JIT compilation tentative for 01/21/25
+- Diff numbaWithOpenMP vs. upstream
+
+### Minutes
+- Discuss the diff of numbaWithOpenmp and upstream numba, stopped at `lowering.py`
+  - Target extensions should cover most of the functionality
+  - Giorgis keeps detailed notes
+  - Use nvidia numba as an example
+- [ACTION] Giorgis Set up the meeting on Proteus JIT compilation
+
 ## 12/10/2024
 
 ### Attendees
