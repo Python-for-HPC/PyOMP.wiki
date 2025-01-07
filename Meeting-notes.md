@@ -1,3 +1,17 @@
+## 01/13/2025
+
+### Attendees
+Giorgis
+
+### Agenda
+- Issues with github CI
+
+### Minutes
+
+
+### TODO list
+- [ACTION] Giorgis, create pyomp as an extension to Numba
+
 ## 12/17/2024
 
 ### Attendees
