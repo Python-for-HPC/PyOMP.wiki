@@ -1,13 +1,16 @@
 ## 01/13/2025
 
 ### Attendees
-Giorgis
+Todd, Giorgis
 
 ### Agenda
 - Issues with github CI
+- Proteus discussion in Numba office hours
 
 ### Minutes
-
+- Giorgis will email Stuart about the proteus presentation for 01/27 and ask for info
+- Github CI issues is with a bug in conda telemetry plugin, fixed in release 0.1.4 to be merged
+- Re-schedule this meeting for every other week, adjust to Todd's schedule
 
 ### TODO list
 - [ACTION] Giorgis, create pyomp as an extension to Numba
