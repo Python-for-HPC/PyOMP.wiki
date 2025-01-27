@@ -1,7 +1,7 @@
 ## 01/27/2025
 
 ### Attendees
-Todd, Giorgis
+Todd, Stuart, Tim, Giorgis
 
 ### Agenda
 - Merge release 0.1.4
