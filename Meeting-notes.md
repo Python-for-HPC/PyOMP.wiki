@@ -1,3 +1,26 @@
+## 01/27/2025
+
+### Attendees
+Todd, Giorgis
+
+### Agenda
+- Merge release 0.1.4
+- SC25 tutorial
+- Re-send the SC24 paper
+- Tim needs access to a machine with GPUs (NERSC?)
+- Tutorial at NERSC before SC25 tutorial
+
+### Minutes
+- Release 0.1.4 creates all packages, will merge
+- Full, hands-on tutorial for SC25
+- Go for SciPy 2025 https://cfp.scipy.org/scipy2025/cfp, another possibility: https://ieee-hpec.org/, maybe both
+- Tim will contact Helen at NERSC
+
+### TODO list
+- [ACTION] Ask @elyurn on his use case with numba_mpi
+
+- [ACTION] Giorgis, create pyomp as an extension to Numba
+
 ## 01/13/2025
 
 ### Attendees
