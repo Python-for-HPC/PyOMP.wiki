@@ -1,3 +1,20 @@
+## 02/03/2025
+
+### Attendees
+Todd, Stuart, Bronis, Giorgis
+
+### Agenda
+- Upload SC24 to arxiv
+- Decide track for SciPy
+
+### Minutes
+- Agreement to submit to arxiv
+- SciPy tutorial and talk (ask Tim about tutorial)
+
+### TODO list
+- [ACTION] Ask @elyurn on his use case with numba_mpi
+- [ACTION] Giorgis, create pyomp as an extension to Numba
+
 ## 01/27/2025
 
 ### Attendees
