@@ -1,7 +1,7 @@
 ## 02/10/2025
 
 ### Attendees
-Stuart, Giorgis
+Stuart, Todd, Giorgis
 
 ### Agenda
 - Released 0.1.4, deployment is green
