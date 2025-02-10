@@ -1,3 +1,24 @@
+## 02/10/2025
+
+### Attendees
+Stuart, Giorgis
+
+### Agenda
+- Released 0.1.4, deployment is green
+- Prepare SciPy'25 submission
+- Prepare NERSC tutorial
+- Submit SC'25 tutorial
+
+### Minutes
+
+
+### TODO list
+- [ACTION] Giorgis, ping Tim about SciPy tutorial and NERSC tutorial
+- [ACTION] Giorgis, prepare submission to SciPy'25
+- [ACTION] Giorgis, upload SC24 to arxiv
+- [ACTION] Giorgis, create pyomp as an extension to Numba
+- [ACTION] Ask @elyurn on his use case with numba_mpi
+
 ## 02/03/2025
 
 ### Attendees
