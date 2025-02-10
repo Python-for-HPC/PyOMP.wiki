@@ -10,6 +10,9 @@ Stuart, Todd, Giorgis
 - Submit SC'25 tutorial
 
 ### Minutes
+- Stuart: good to add demoing in the talk proposal. Check SciPy'24 past talks in youtube (PIXIE was presented).
+- SciPy'25, Giorgis might have a complication with attending the conference (9-11 July). Todd or Tim may be able to present. Go forward with the submission and figure it out.
+- Todd, we should follow-up with @elyurn about numba_mpi and PyOMP. Maybe there are incompatibilities. Giorgis will follow-up with that.
 
 
 ### TODO list
