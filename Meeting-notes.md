@@ -1,3 +1,20 @@
+## 02/24/2025
+
+### Attendees
+Giorgis
+
+### Agenda
+- Draft SciPy'25 submission
+
+### Minutes
+- Giorgis may not be able to attend, need to figure it out, will also send an email to SciPy organization to see if it's possible to present online
+
+### TODO list
+- [ACTION] Giorgis, submit to SciPy'25
+- [ACTION] Giorgis, upload SC24 to arxiv
+- [ACTION] Giorgis, create pyomp as an extension to Numba
+- [ACTION] Ask @elyurn on his use case with numba_mpi (waiting reply, re-ping?)
+
 ## 02/10/2025
 
 ### Attendees
