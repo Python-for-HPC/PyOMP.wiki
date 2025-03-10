@@ -1,7 +1,22 @@
+## 03/10/2025
+
+### Attendees
+Todd, Giorgis
+
+### Agenda/Minutes
+- Not submitting to SciPY'25 for logistic reasons
+  - Focus on SC25 tutorial, HPEC paper, and NERSC tutorial
+- Tutorial for SC25, deadline Apr 28th 2025
+
+### TODO list
+- [ACTION] Giorgis, upload SC24 to arxiv
+- [ACTION] Giorgis, create pyomp as an extension to Numba
+- [ACTION] Ask @elyurn on his use case with numba_mpi (waiting reply, re-ping?)
+
 ## 02/24/2025
 
 ### Attendees
-Giorgis
+Todd, Stuart, Giorgis
 
 ### Agenda
 - Draft SciPy'25 submission
