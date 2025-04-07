@@ -1,12 +1,22 @@
-## 03/10/2025
+## 04/07/2025
 
 ### Attendees
-Todd, Giorgis
+Todd, Stuart, Giorgis
 
 ### Agenda/Minutes
-- Not submitting to SciPY'25 for logistic reasons
-  - Focus on SC25 tutorial, HPEC paper, and NERSC tutorial
-- Tutorial for SC25, deadline Apr 28th 2025
+- Update on PyOMP refactoring
+  - CPU parallelism tests pass
+  - CPU target offloading tests pass
+  - GPU target offloading tests WIP
+  - Anaconda doesn't put out metapackages (it's us not them), pyomp will not be a metapackage after refactoring, then it depends on popularity
+  - Numba will remove installation of NRT C files (will provide some other means though, e.g., bitcode)
+  - Follow up with updating the deployment in PyOMP (install as a standalone package with dependencies on numba etc.)
+  - Naming: PyOMP (+3), numba-pyomp (+1), numba-openmp (+1) (technically, naming can change later on relatively easily)
+- SC25 Tutorial
+  - Full-day hands-on tutorial
+  - Use NERSC resources
+  - Tim, Helen, and Giorgis (one more assistant on the floor would be helpful)
+  - Ready-to-submit by next week (deadline Apr. 28)
 
 ### TODO list
 - [ACTION] Giorgis, upload SC24 to arxiv
