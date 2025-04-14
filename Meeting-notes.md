@@ -1,3 +1,31 @@
+## 04/14/2025
+
+### Attendees
+Todd, Stuart, Giorgis
+
+### Agenda/Minutes
+- Update on PyOMP refactoring
+  - Pass all tests (CPU, GPU)
+  - Working on conda packaging
+- Testing
+  - For more numba versions
+  - Compile custom pass with different LLVM versions, llvmlite
+  - numba 0.60 -> numpy 2, python 3.9 - 3.12 [most popular 3.10, 3.11, 3.8]
+  - numba 0.61 -> LLVM 15, numpy 2, python 3.13
+  - Support numpy 2 to get to users
+  - pypi: pypistats.org
+  - conda: condastats
+- SC25 Tutorial
+  - Asked at LLNL, we may be able to use AWS with GPU support
+- LLVM versions targeting by Numba
+  - LLVM 19 until EOY
+
+
+### TODO list
+- [ACTION] Giorgis, update conda installation in pyomp repo with pyomp as an extension to Numba
+- [ACTION] Giorgis, upload SC24 to arxiv
+- [ACTION] Ask @elyurn on his use case with numba_mpi (waiting reply, re-ping?)
+
 ## 04/07/2025
 
 ### Attendees
