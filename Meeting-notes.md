@@ -1,3 +1,43 @@
+## 04/28/2025
+
+### Attendees
+Todd, Giorgis
+
+### Agenda/Minutes
+- Update on PyOMP refactoring
+  - Conda packaging done
+  - Do we need the python C++ bindings? Maybe we can remove. If we remove then we don't need to test for different numpy versions
+     - nrt_pythonmod
+  - We depend on the python version for the Numba IR we ingest. Test for python versions. We can still have a single python package by handling the python version differences in the openmp package
+  - Alternative API for OpenMP regions:
+    - Ask user to outline a function and decorate with directives
+    - Use inline(?) comments 🤮
+  - PyPi package
+    - it's ok to ask for system-based binary deps
+    - statically link libraries, static binaries
+    - building a pypi package inside a container (manylinux_2014)
+  - Ask conda-forge to include our package (TODO)
+
+- Testing
+  - Create github workflow for testing with different python/numba versions (assume numpy dep can be dropped)
+
+- Plan
+  - pypi package, conda forge || refactoring for modularity, integrate HIP, integrate Proteus
+
+- OpenMP offloading on Apple GPUs (Metal API?)
+
+- Point out more on GPU offloading in the docs
+
+- Keep a list of things-to-support in OpenMP and ask ppl to upvote
+
+- Ask Tim about the NERSC tutorial and presentation
+
+- Another group is the MC/DC group: https://github.com/CEMeNT-PSAAP/MCDC?tab=readme-ov-file
+
+### TODO list
+- [ACTION] Giorgis, upload SC24 to arxiv
+- [ACTION] Ask @elyurn on his use case with numba_mpi (waiting reply, re-ping?)
+
 ## 04/14/2025
 
 ### Attendees
