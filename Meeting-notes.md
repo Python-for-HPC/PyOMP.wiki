@@ -1,7 +1,7 @@
 ## 04/28/2025
 
 ### Attendees
-Todd, Giorgis
+Todd, Stuart, Giorgis
 
 ### Agenda/Minutes
 - Update on PyOMP refactoring
