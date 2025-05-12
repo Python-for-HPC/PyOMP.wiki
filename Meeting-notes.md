@@ -1,3 +1,25 @@
+## 05/12/2025
+
+### Attendees
+Tim, Todd, Stuart, Giorgis
+
+### Agenda/Minutes
+- ARB talk on PyOMP: June 5th
+  - Using parallel accelerator for workshare directive
+  - To specify or not?
+  - Our position: we need support from ARB and members, and collaboration to create a user base (specification is not needed right now)
+- Logos
+<img src="https://github.com/user-attachments/assets/1da162f1-cedf-4b39-a19d-56af60d04cdc" width="200" />
+<img src="https://github.com/user-attachments/assets/c049e31d-98e9-4236-8049-d72dd724094b" width="200" />
+<img src="https://github.com/user-attachments/assets/3f20c689-1d49-4f41-bf8b-ce317d050de3" width="200" />
+- PyPi packaging
+  - use setuptools instead of `clang` for linking the target
+  - try to use the llvmlite as the library
+  - llvm-openmp-dev
+
+### TODO list
+Ditto
+
 ## 04/28/2025
 
 ### Attendees
