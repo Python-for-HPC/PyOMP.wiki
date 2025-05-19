@@ -1,3 +1,14 @@
+## 05/19/2025
+
+### Attendees
+Todd, Stuart, Giorgis
+
+### Agenda/Minutes
+- No technical update
+
+### TODO list
+Ditto
+
 ## 05/12/2025
 
 ### Attendees
