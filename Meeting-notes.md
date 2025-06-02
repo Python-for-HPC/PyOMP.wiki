@@ -1,3 +1,65 @@
+## 06/02/2025
+
+### Attendees
+Todd, Stuart, Tim, Bronis, Giorgis
+
+### Agenda/Minutes
+- OpenMP ARB discussion
+- PI example with race condition
+  - python has different variable scoping than C
+  - we need to be explicit how variables are treated by default inside an OpenMP [default(shared)]
+  - look at specification differences between C/C++ and Fortran
+  - ready to use for "production"
+
+```python
+from numba import njit
+from numba.openmp import openmp_context as openmp
+from numba.openmp import omp_set_thread_num
+@njit
+def pi(NumSteps, debug):
+    if debug:
+        x = 0
+        print("number of steps = ", NumSteps,"and x is",x)
+
+    sum=0.0
+    stepsize=1.0/(NumSteps)
+    with openmp("parallel for reduction(+:sum)"):
+        for i in range(0,NumSteps):
+            x=(i+0.5)*stepsize
+            sum = sum + (4.0/(1.0+x*x))
+
+    if debug:
+        x = 0
+        print("number of steps = ", NumSteps,"and x is",x)
+        
+    return sum*stepsize
+
+pi(100000,True)    #race condition
+pi(100000,False)   #No race condition
+```
+
+```cpp
+double x; 👈 C has definitions and scope
+if(debug) ...
+#pragma omp reduction (+:sum)
+{
+   x= ...  👈 BUG: this should be private
+}
+
+```
+The correct C would be:
+```cpp
+double x; 👈 C has definitions and scope
+if(debug) ...
+#pragma omp reduction (+:sum)
+{
+   double x =... 👈 Definition that shadows the outside region one
+}
+```
+
+### TODO list
+- PyOMP packaging for PyPi
+
 ## 05/19/2025
 
 ### Attendees
