@@ -1,3 +1,18 @@
+## 06/09/2025
+
+### Attendees
+Tim, Stuart, Todd, Giorgis
+
+### Agenda/Minutes
+- OpenMP ARB results 
+  * Statement until SC that PyOMP is the basic for the Python OpenMP lang. spec.
+  * Argue that specification needs to target statically-compiled Python (with types)
+  * Get more ARB members involved with PyOMP, get development help
+   - Good to finish refactoring for modularity of PyOMP
+
+### TODO list
+- PyOMP packaging for PyPi
+
 ## 06/02/2025
 
 ### Attendees
