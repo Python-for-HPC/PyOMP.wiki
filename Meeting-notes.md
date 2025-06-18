@@ -5,7 +5,7 @@ Tim, Stuart, Todd, Giorgis
 
 ### Agenda/Minutes
 - OpenMP ARB results 
-  * Statement until SC that PyOMP is the basic for the Python OpenMP lang. spec.
+  * Statement until SC that PyOMP is the basis for the Python OpenMP lang. spec.
   * Argue that specification needs to target statically-compiled Python (with types)
   * Get more ARB members involved with PyOMP, get development help
    - Good to finish refactoring for modularity of PyOMP
