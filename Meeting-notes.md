@@ -1,3 +1,16 @@
+## 06/23/2025
+
+### Attendees
+Todd, Stuart, Giorgis
+
+### Agenda/Minutes
+- Email sent to OpenMP ARB
+- Next steps: PyPi, Refactoring + Contact MC/DC group
+- Find out when Numba is moving to LLVM 20 (Stuart)
+
+### TODO list
+- PyOMP packaging for PyPi
+
 ## 06/09/2025
 
 ### Attendees
