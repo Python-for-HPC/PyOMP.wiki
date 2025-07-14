@@ -1,3 +1,20 @@
+## 07/14/2025
+
+### Attendees
+Todd, Stuart, Giorgis
+
+### Agenda/Minutes
+- Email sent to OpenMP ARB (sent)
+  - Follow up with this
+- Next steps: PyPi, Refactoring + Contact MC/DC group
+  - TODO
+- Find out when Numba is moving to LLVM 20 (Stuart)
+  - Next release! (RC within 1 month) [1-2 weeks RC period]
+- IWOMP paper got accepted 🎉
+  - TODO: create the camera ready (deadline July 25th)
+  - Respond to reviewer feedback, esp. on disabling with statements of PyOMP
+  - Respond to the acceptance notification with comments
+
 ## 06/23/2025
 
 ### Attendees
