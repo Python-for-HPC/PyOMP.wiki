@@ -1,3 +1,19 @@
+## 07/21/2025
+
+### Attendees
+Todd, Bronis, Stuart, Giorgis
+
+### Agenda/Minutes
+- ...
+  - Python mailing list
+  - Schedule meeting (check on frequency)
+  - Invite members
+- IWOMP paper
+  - Camera ready
+
+### Backlog
+- Next steps: PyPi, Refactoring + Contact MC/DC group
+
 ## 07/14/2025
 
 ### Attendees
