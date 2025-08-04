@@ -1,3 +1,22 @@
+## 08/04/2025
+
+### Attendees
+Giorgis
+
+### Agenda/Minutes
+- IWOMP camera ready is done
+- Prepare slides for the IWOMP presentation (Oct 1-3 UNC Charlotte)
+- OpenMP Python stuff progressing (added Todd, Stuart, Tim to mailing list)
+
+- CPython talk on virtual threads
+- 3.13 GIL-free impl.
+
+- Numba `no_rewrites` turns off arrayexpr, and other things (such as semantic constant propagation), flatten computation to a loop
+  - Still needs dynamic to store result => Numba CUDA has support for that
+
+### Backlog
+- Next steps: PyPi, Refactoring + Contact MC/DC group
+
 ## 07/21/2025
 
 ### Attendees
