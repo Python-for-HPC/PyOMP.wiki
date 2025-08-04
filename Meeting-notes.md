@@ -1,7 +1,7 @@
 ## 08/04/2025
 
 ### Attendees
-Giorgis
+Todd, Stuart, Giorgis
 
 ### Agenda/Minutes
 - IWOMP camera ready is done
