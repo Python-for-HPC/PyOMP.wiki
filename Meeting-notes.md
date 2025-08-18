@@ -1,3 +1,27 @@
+## 08/18/2025
+
+### Attendees
+Todd, Stuart, Giorgis
+
+### Agenda/Minutes
+- Progress on PyPi packaging
+  - llvmdev on manylinux
+    - careful with conda tooling/libraries in the container
+    - cxx abi version
+  - llvm-openmp-dev on manylinux
+  - pyomp pass on manylinux
+  - use cibuildwheel to build through manylinux containers
+  - pre-build llvmdev for manylinux
+    - https://anaconda.org/numba/llvmdev/files?channel=manylinux2014
+    - libomtarget bitcode libraries need clang => be careful, may need to bring clang from a separate conda env
+  - llvmlite to LLVM 20 is close
+
+
+
+### Backlog
+- Prepare slides for the IWOMP presentation (Oct 1-3 UNC Charlotte)
+- Next steps: PyPi, Refactoring + Contact MC/DC group
+
 ## 08/04/2025
 
 ### Attendees
@@ -15,7 +39,6 @@ Todd, Stuart, Giorgis
   - Still needs dynamic to store result => Numba CUDA has support for that
 
 ### Backlog
-- Next steps: PyPi, Refactoring + Contact MC/DC group
 
 ## 07/21/2025
 
