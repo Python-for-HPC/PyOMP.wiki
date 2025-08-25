@@ -1,3 +1,19 @@
+## 08/25/2025
+
+### Attendees
+Todd, Giorgis
+
+### Agenda/Minutes
+- Progress on PyPi packaging
+  - remove llvm-openmp-dev, pyomp builds llvm-openmp
+    - use llvmdev and clang from conda
+  - using cibuildwheel
+  - almost complete
+
+### Backlog
+- Prepare slides for the IWOMP presentation (Oct 1-3 UNC Charlotte)
+- Next steps: PyPi, Refactoring + Contact MC/DC group
+
 ## 08/18/2025
 
 ### Attendees
