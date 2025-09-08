@@ -9,6 +9,7 @@ Todd, Stuart, Giorgis
     - use llvmdev and clang from conda
   - using cibuildwheel
   - working on publishing
+- Advertise the PyPi installation
 - We can talk about the OpenMP Python lang. subcommittee
 - Setting up a meeting for the OpenMP spec. work
 - Numba will be based on LLVM 20 (next release) [2-3 weeks for the final version]
