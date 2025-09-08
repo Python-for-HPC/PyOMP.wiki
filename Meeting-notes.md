@@ -1,3 +1,33 @@
+## 09/08/2025
+
+### Attendees
+Todd, Stuart, Giorgis
+
+### Agenda/Minutes
+- Progress on PyPi packaging
+  - remove llvm-openmp-dev, pyomp setup.py builds llvm-openmp
+    - use llvmdev and clang from conda
+  - using cibuildwheel
+  - working on publishing
+- We can talk about the OpenMP Python lang. subcommittee
+- Setting up a meeting for the OpenMP spec. work
+- Numba will be based on LLVM 20 (next release) [2-3 weeks for the final version]
+  - cmake build system (yay!)
+  - Python 3.14 support coming up
+- PyOMP catching up (right now numba 0.57, 0.58 and Python 3.9 - 3.11)
+  - Testing for those versions and python 3.9 - 3.11
+  - Testing non-target and target constructs for CPU and GPU
+     - GPU machine decommissioned, will update to new one
+  - Can we drop versions to test?
+  => Create the test matrix
+- Resources for package stats:
+  - https://pepy.tech
+  - https://clickpy.clickhouse.com/dashboard/numba
+
+### Backlog
+- Prepare slides for the IWOMP presentation (Oct 1-3 UNC Charlotte)
+- Next steps: PyPi, Refactoring + Contact MC/DC group
+
 ## 08/25/2025
 
 ### Attendees
