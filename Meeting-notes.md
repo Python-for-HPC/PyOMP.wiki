@@ -1,3 +1,24 @@
+## 09/15/2025
+
+### Attendees
+Todd, Stuart, Giorgis
+
+### Agenda/Minutes
+- Uploaded PyPI package🎉
+- Testing for python versions and numba versions
+- Advertise the PyPi installation
+- Setting up a meeting for the OpenMP spec. work
+- Numba
+  - PR with free threading
+- Refactoring vs. updating
+  - Go for updating to support newer GPUs (Todd)
+  - Updating should be easy; LLVM 15 in Numba 0.61 can have typed pointers (up to llvmlite 0.44 -- source code llvmlite 0.43 for testing)
+
+
+### Backlog
+- Prepare slides for the IWOMP presentation (Oct 1-3 UNC Charlotte)
+- Next steps: PyPi, Refactoring + Contact MC/DC group
+
 ## 09/08/2025
 
 ### Attendees
