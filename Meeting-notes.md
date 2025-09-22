@@ -1,3 +1,18 @@
+## 09/22/2025
+
+### Attendees
+Bronis, Stuart, Giorgis
+
+### Agenda/Minutes
+- Bugfix for GPU reductions
+  - todo release 0.3.1
+- Slides draft for IWOMP
+  - logo for anaconda is fine
+
+### Backlog
+- Prepare slides for the IWOMP presentation (Oct 1-3 UNC Charlotte)
+- Next steps: PyPi, Refactoring + Contact MC/DC group
+
 ## 09/15/2025
 
 ### Attendees
