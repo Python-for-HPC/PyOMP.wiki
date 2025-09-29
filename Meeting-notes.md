@@ -1,3 +1,37 @@
+## 09/29/2025
+
+### Attendees
+Todd, Bronis, Stuart, Giorgis
+
+### Agenda/Minutes
+- Optimize GPU reduction
+  - hierarchical atomics
+
+- Tripcount
+  - do we know it at compile time
+  - use bounds calculation expression at upper level
+
+- Update for Numba 0.61.2
+  - llvmlite 0.44 builds with LLVM 15.0.7
+  - updates in PyOMP pass
+  - update in packaging if using LLVM OpenMP 15.0.7
+  - tried Numba with LLVM OpenMP 14.0.6
+    - works but LLVM optimizer bug: wrongful dead store elimination
+    - numba/llvmlite from numba channel or pypi
+    - llvmlite (latest) exposes the build configuration of LLVM
+    - differences between the passes in opt O3 and numba's O3 pipeline
+      - NUMBA_OPT
+
+- Discuss versioning and compatibility
+  - align pyomp version with numba versions
+  - pyomp minor version based on what version of numba we support
+  - pyomp distributed openmp lib tied to the LLVM version that numba's llvmlite works with
+
+
+### Backlog
+- Finalize slides for the IWOMP presentation (Oct 1-3 UNC Charlotte)
+- Next steps: PyPi, Refactoring + Contact MC/DC group
+
 ## 09/22/2025
 
 ### Attendees
