@@ -1,3 +1,16 @@
+## 10/06/2025
+
+### Attendees
+Todd, Stuart, Giorgis
+
+### Agenda/Minutes
+- Post-IWOMP discussion
+- Discuss combined construct bug
+  - TODO: Share Numba IR to solve
+
+### Backlog
+- Next steps: PyPi, Refactoring + Contact MC/DC group
+
 ## 09/29/2025
 
 ### Attendees
