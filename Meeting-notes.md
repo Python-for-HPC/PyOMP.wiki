@@ -1,3 +1,16 @@
+## 10/13/2025
+
+### Attendees
+Bronis, Todd, Stuart, Giorgis
+
+### Agenda/Minutes
+- Clarify PyCon25 discussion on reference counting with Numba nopython mode
+- Combined construct bug
+  -  `$cp` is used for returning from the caller of the target region
+
+### Backlog
+- Next steps: PyPi, Refactoring + Contact MC/DC group
+
 ## 10/06/2025
 
 ### Attendees
