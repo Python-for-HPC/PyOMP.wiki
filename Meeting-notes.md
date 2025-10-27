@@ -1,3 +1,22 @@
+## 10/27/2025
+
+### Attendees
+Bronis, Stuart, Todd, Giorgis
+
+### Agenda/Minutes
+- Refactoring
+  - Merge PR with just code reorganization
+  - Follow-up with changes that affect structure
+- Outlined OpenMP regions in Numba IR for cleaner compilation
+  - Existing outlining code (e.g., CallContextType) in with-lifting has "compiler re-entrant" bug
+  - Outlining avoids Numba optimization issues (e.g., propagation across non-openmp & openmp regons)
+  - Isolate the compilation pipeline for customization
+  - Design question on how to handle dispatching for offloading for host/device different compilation targets
+    - Deal with it in python with overloading: messy
+    - Create different dispatchers per target, forward the compilation output of device to host
+      - Cleaner for now, to explore
+
+
 ## 10/20/2025
 
 ### Attendees
