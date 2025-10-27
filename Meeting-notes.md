@@ -1,3 +1,18 @@
+## 10/20/2025
+
+### Attendees
+Siu, Todd, Stuart, Giorgis
+
+### Agenda/Minutes
+- $cp$ variable issue
+  - Consolidates multiple `pop_block` blocks to single exit
+  - May move code in the `with` context (could be a source of problems)
+  - Problem localized to Python 3.10 bytecode
+    - 3.10 EOL 2026, workaround is reasonable
+
+### Backlog
+- Next steps: PyPi, Refactoring + Contact MC/DC group
+
 ## 10/13/2025
 
 ### Attendees
