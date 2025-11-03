@@ -1,3 +1,12 @@
+## 11/03/2025
+
+### Attendees
+Todd, Giorgis
+
+### Agenda/Minutes
+- Working on SC25 tech talk
+- Need address of Stuart for the award
+
 ## 10/27/2025
 
 ### Attendees
