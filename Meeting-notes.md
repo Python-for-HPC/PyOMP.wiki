@@ -1,3 +1,11 @@
+## 11/10/2025
+
+### Attendees
+Todd, Stuart, Giorgis
+
+### Agenda/Minutes
+- Working on refactoring (dead code), refactoring (outlining), inlined openmp execution
+
 ## 11/03/2025
 
 ### Attendees
