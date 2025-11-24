@@ -1,3 +1,13 @@
+## 11/24/2025
+
+### Attendees
+Todd, Stuart, Bronis, Giorgis
+
+### Agenda/Minutes
+- SC25 updates
+- Dec 4, Python internals
+- Dec 18, OpenMP spec overview
+
 ## 11/10/2025
 
 ### Attendees
