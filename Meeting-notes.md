@@ -1,3 +1,18 @@
+## 12/01/2025
+
+### Attendees
+Stuart, Todd, Giorgis
+
+### Agenda/Minutes
+- PyOMP issue on atomics: https://github.com/Python-for-HPC/PyOMP/issues/33
+  - should work, codegen for atomics is there
+- openmp function to create openmp context in its body for bodyless directives (barrier, ...)
+  - present next week attempts and what fails
+  - possible impl. at Numba IR with a rewrite pass (early)
+  - possibly naming conflicts for openmp context AND openmp function
+- Tim's email: jitclass
+  - hard to support on GPU (mapping data, self)
+
 ## 11/24/2025
 
 ### Attendees
