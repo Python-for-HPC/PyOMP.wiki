@@ -1,7 +1,7 @@
 ## 01/12/2026
 
 ### Attendees
-Giorgis
+Todd, Stuart, Giorgis
 
 ### Agenda/Minutes
 - WIP Update PyOMP to latest Numba/llvmlite to support more GPU archs
