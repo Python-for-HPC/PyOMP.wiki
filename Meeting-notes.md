@@ -1,3 +1,13 @@
+## 01/12/2026
+
+### Attendees
+Giorgis
+
+### Agenda/Minutes
+- WIP Update PyOMP to latest Numba/llvmlite to support more GPU archs
+- Publicize: numpy, scipy, python.org discourse
+- Talk @ SciPy 2026 for PyOMP and publicize OpenMP Python subcommittee
+
 ## 12/01/2025
 
 ### Attendees
