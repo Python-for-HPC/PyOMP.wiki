@@ -1,3 +1,19 @@
+## 02/02/2026
+
+### Attendees
+Todd, Stuart, Bronis, Giorgis
+
+### Agenda/Minutes
+- PyOMP v0.4.x released 🎉 
+- WIP support Numba 0.62+
+- Numba will stay in LLVM 20 for some time
+  - Upgrading LLVM is challenging
+- Next steps:
+  - Support Numba O.62+
+  - Support AMDGPU
+  - Use more OpenMPIRBuilder interfaces
+  - Investigate Intel GPU support
+
 ## 01/12/2026
 
 ### Attendees
