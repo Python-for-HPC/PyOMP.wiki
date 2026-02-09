@@ -9,6 +9,8 @@ Stuart, Giorgis
   - PyOMP 0.5.0 supporst Numba 0.62.x, 0.63.x
 - Next development goals is to support AMD GPUs
   - Investigate using numba-hip
+  - Re-design expressing the device target for offloading regions
+    - Current scheme is based on convention: device(0) -> NVIDIA GPU, device(1) -> Host
 
 ## 02/02/2026
 
