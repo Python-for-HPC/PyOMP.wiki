@@ -4,7 +4,11 @@
 Stuart, Giorgis
 
 ### Agenda/Minutes
-
+- PyOMP has a double release that catches up with latest Numba
+  - PyOMP 0.4.0 supports Numba 0.61.x
+  - PyOMP 0.5.0 supporst Numba 0.62.x, 0.63.x
+- Next development goals is to support AMD GPUs
+  - Investigate using numba-hip
 
 ## 02/02/2026
 
