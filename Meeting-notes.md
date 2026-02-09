@@ -1,6 +1,14 @@
 ## 02/02/2026
 
 ### Attendees
+Stuart, Giorgis
+
+### Agenda/Minutes
+
+
+## 02/02/2026
+
+### Attendees
 Todd, Stuart, Bronis, Giorgis
 
 ### Agenda/Minutes
