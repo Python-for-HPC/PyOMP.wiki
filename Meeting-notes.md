@@ -1,7 +1,7 @@
 ## 02/23/2026
 
 ### Attendees
-Stuart, Todd, Giorgis
+Bronis, Stuart, Todd, Giorgis
 
 ### Agenda/Minutes
 - Release 0.5.1
