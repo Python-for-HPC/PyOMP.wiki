@@ -1,3 +1,30 @@
+## 02/23/2026
+
+### Attendees
+Stuart, Todd, Giorgis
+
+### Agenda/Minutes
+- Release 0.5.1
+  - Bugfix: openmp and omptarget runtime loading
+  - Sensible handling of device ids with device infos
+    - TODO: caching
+    - TODO: closure over device ids, expose it in a container
+  - Expand openmp string patterns
+    - LOOK: literally (caching)
+  - Handle decorator wrappers
+
+- numba-hip updates
+  - Mixes LLVM versions from Numba codegen and rocm backend
+    - Support up to numba 0.60.0
+    - Gripe: String sub for typed pointers to untyped is buggy
+  - Trying based on numba 0.63
+    - Avoids buggy string sub
+    - Code is generated but does not execute, still debugging
+
+- Numba 0.64 is out
+  - TODO: support building with 0.64
+  - Release schedule TBD (more frequent releases ~2 mo)
+  
 ## 02/02/2026
 
 ### Attendees
