@@ -1,3 +1,14 @@
+## 03/02/2026
+
+### Attendees
+Todd, Stuart, Giorgis
+
+### Agenda/Minutes
+- Working on caching
+  - hint: scan for absence of global pointers
+  - hint: recreate state at runtime for unserializable stuff
+- Working on integrating numba-hip
+
 ## 02/23/2026
 
 ### Attendees
