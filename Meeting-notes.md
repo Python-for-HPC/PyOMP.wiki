@@ -7,9 +7,9 @@ Stuart, Todd, Giorgis
 - Implemented support for AMDGPU (branch: support-amdgpu)
   - All tests pass
   - Versioning
-    - Bump PyOMP 0.6 (amdgpu support, numba 0.64+)
+    - Bump PyOMP to 0.6 (amdgpu support, numba 0.64+)
   - Packaging
-    - rocm packages on pypi (see numba-hip/pyprojec.toml)
+    - rocm packages on pypi (see numba-hip/pyproject.toml)
     - numba-hip NOT packaged
 - Todos
   - Implement early outlining
