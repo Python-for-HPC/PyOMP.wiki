@@ -1,3 +1,27 @@
+## 03/16/2026
+
+### Attendees
+Stuart, Todd, Giorgis
+
+### Agenda/Minutes
+- Implemented support for AMDGPU (branch: support-amdgpu)
+  - All tests pass
+  - Versioning
+    - Bump PyOMP 0.6 (amdgpu support, numba 0.64+)
+  - Packaging
+    - rocm packages on pypi (see numba-hip/pyprojec.toml)
+    - numba-hip NOT packaged
+- Todos
+  - Implement early outlining
+  - Test for sub-optimal gpu launch configurations (e.g., "launch with 1 thread is bad")
+  - Prototype kwargs API
+  - Add more directives and clauses (better if user-driven)
+
+### Pending tasks
+- Working on caching
+  - hint: scan for absence of global pointers
+  - hint: recreate state at runtime for unserializable stuff
+
 ## 03/02/2026
 
 ### Attendees
