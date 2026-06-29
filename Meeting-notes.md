@@ -1,3 +1,40 @@
+## 06/29/2026
+
+### Attendees
+Stuart, Todd, Giorgis
+
+### Agenda/Minutes
+  * Update PyOMP to build and install with newer Numba versions
+    - Up to 0.65.x based on LLVM 20
+    - 0.66.x coming up is based on LLVM 22 (may need LLVM plugin changes)
+
+  * Outlining with _CallContext
+    - Caching next
+
+  * Numba has free-threading packages (3.14t)
+    - Catch up with PyOMP
+
+#### PENDING
+- AMDGPU numba-hip
+  - conda-forge based package?
+  - fork for typing/target context
+- Todos
+  1. Caching
+     - cache index (what in which file)
+     - cache key: (function name, arch, abi flags, ...)
+     - cache file: ELF bytes
+     - in-memory caching, issue with globals closure not being used for key-ing in the in-memory cache
+       - make the openmp offloading query apis numba overloads at compile time
+       - how to re-trigger a compilation?
+       - add a set of flags for openmp to key the in-memory cache
+  - Implement early outlining
+  - Test for sub-optimal gpu launch configurations (e.g., "launch with 1 thread is bad")
+  - ~~Prototype kwargs API~~
+  - Add more directives and clauses (better if user-driven)
+    - nowait
+    - atomics
+
+
 ## 04/20/2026
 
 ### Attendees
