@@ -1,3 +1,31 @@
+## 08/10/2026
+
+### Attendees
+Stuart, Todd, Giorgis
+
+### Agenda/Minutes
+- Porting changes from possible python specification
+  - simplify with default SHARED: update handling and testing
+     - PyOMP: switch behavior to default SHARED, keep privatizing code gated through env var
+  - slices are same as PyOMP
+  - implementations PyOMP can help specification
+  - specification FAQ to clarify reasons for decisions
+
+- External contributions
+  - Expanding reductions PR (review)
+
+- AI policy
+  - Giorgis: Draft one for PyOMP and PR
+
+- Numba 0.67 will be out soon
+  - next release is python 3.15 support
+  - more catchup for PyOMP
+
+- See previous
+
+#### PENDING
+- See previous
+
 ## 06/29/2026
 
 ### Attendees
