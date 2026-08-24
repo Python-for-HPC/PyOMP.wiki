@@ -1,3 +1,27 @@
+## 08/24/2026
+
+### Attendees
+Todd, Giorgis
+
+### Agenda/Minutes
+1. GPU tests through modal
+  - Todd proposed to add a specifier in title/comments if cost/time becomes an issue
+2. issue https://github.com/Python-for-HPC/PyOMP/issues/72 not transferring a.size
+  - are there other metadata that are needed?
+  - check numba-cuda, what does it transfer
+3. issue with CUDA 13 and blackwell gpus
+  - Option a: sidestep and update PyOMP for newer Numba/llvmlite based on LLVM 22 (solves the issue)
+  - Option b: backport to libomptarget 20.1.8
+4. Align with Intel directives for our own PyOMP IR nodes and intrinsics
+  - Transformations for lowering in PyOMP LLVM pass will require changing
+  - Intel GPU support using open-source tooling
+5. Spec work
+  - Check triage commits
+  - Check PRs by Robert on quality improvements (merge upstream head, python block markers)
+
+### PENDING
+See previous
+
 ## 08/17/2026
 
 Cancelled
