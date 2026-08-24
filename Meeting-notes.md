@@ -1,7 +1,7 @@
 ## 08/24/2026
 
 ### Attendees
-Todd, Giorgis
+Bronis, Todd, Giorgis
 
 ### Agenda/Minutes
 1. GPU tests through modal
