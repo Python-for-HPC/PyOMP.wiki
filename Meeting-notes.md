@@ -1,3 +1,19 @@
+## 08/31/2026
+
+### Attendees
+Todd, Giorgis
+
+### Agenda/Minutes
+1. Spec work
+  - Logistics
+  - ? Try AI for notes and design document ?
+2. Smart privatization
+  - Todd has PR
+  - Change SMART_PRIVATIZE default to 0 to see if tests pass
+
+### PENDING
+See previous
+
 ## 08/24/2026
 
 ### Attendees
