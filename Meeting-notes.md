@@ -14,7 +14,14 @@ Stuart, Todd, Giorgis
 2. Issue with editable installs
   - `pip install -e .`
   - follow-up with check by Todd, seems to work
-3. 
+3. CircleCI
+  - 5 seats restricting, we're over, CI doesn't run, we need to wait to October (and this will probably happen again)
+4. Numba 0.68 (tentative) release
+  - October 1
+  - LLVM 22
+  - python 3.15
+  - numba IR API? ~> stable
+  - exception handling changes (code structure)
 
 ## 08/31/2026
 
