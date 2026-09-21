@@ -1,3 +1,21 @@
+## 09/21/2026
+
+### Attendees
+Stuart, Todd, Giorgis
+
+### Agenda/Minutes
+1. WIP technical goals PyOMP
+  - align intrinsics with Intel OpenMP intrinsics
+    - ask intel about any copyright issues
+  - support intel gpu (intel/llvm)
+  - add metadata for arrays (e.g, array size)
+  - upgrade building with newer numba versions (using LLVM 22) to avoid blackwell gpu issues
+  - new behavior of shared
+2. Issue with editable installs
+  - `pip install -e .`
+  - follow-up with check by Todd, seems to work
+3. 
+
 ## 08/31/2026
 
 ### Attendees
