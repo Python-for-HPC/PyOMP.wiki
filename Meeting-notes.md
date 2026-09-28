@@ -1,3 +1,28 @@
+## 09/28/2026
+
+### Attendees
+Stuart, Todd, Giorgis
+
+### Agenda/Minutes
+- Release 0.5.2
+  - Numba 0.65.1, last LLVM 20
+- Release 0.6.0
+  - Create PR
+  - Few changes in LLVM API
+  - Changes in OpenMP target device info handling
+    - remove the patch use UUID and native drivers
+- DSA handling by spec discussions
+- Alignment with Intel intrinsics
+  - how to select between Intel SDK or open-source version
+  - caching with Intel's toolchain
+    - may need JIT compilation for a cached artifact
+    - research whether generated binary can execute
+  - Intel GPU updates happened on LLVM 23
+    - Numba 0.68rc1 still on LLVM 22
+  - Reminder: Stuart's question
+- PyOMP external open PRs
+  - follow up
+
 ## 09/21/2026
 
 ### Attendees
