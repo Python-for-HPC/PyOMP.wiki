@@ -1,3 +1,20 @@
+## 10/05/2026
+
+### Attendees
+Todd, Giorgis
+
+### Agenda/Minutes
+- DSA handling by spec discussions
+  - PR passing all tests
+  - Merged
+- Alignment with Intel intrinsics
+  - how to select between Intel SDK or open-source version
+     - env var to set the backend
+  - Intel GPU updates happened on LLVM 23
+    - LLVM 23.1.2 still not feature-full for Intel GPU / SPIR-V backend
+    - wait for updated version
+  - Reminder for the Reminder: Stuart's question
+
 ## 09/28/2026
 
 ### Attendees
