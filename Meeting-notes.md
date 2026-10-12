@@ -1,3 +1,18 @@
+## 10/12/2026
+
+### Attendees
+Stuart, Giorgis
+
+### Agenda/Minutes
+- PyOMP implementation with Intel intrinsics and support for Intel GPU is complete
+  - Review and upstream
+- LLVM 23 and Intel GPU
+  - Not ready yet for Intel GPU codegen
+- NVIDIA numba-cuda works towards MLIR
+  - numba.cuda deprecated in upstream numba
+  - how that affects pyomp
+=> Email chain with Tim (cc Stuart, Todd) on OpenMP Python dissemination for SC26
+
 ## 10/05/2026
 
 ### Attendees
