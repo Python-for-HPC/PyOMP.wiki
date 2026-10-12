@@ -11,6 +11,7 @@ Stuart, Giorgis
 - NVIDIA numba-cuda works towards MLIR
   - numba.cuda deprecated in upstream numba
   - how that affects pyomp
+
 => Email chain with Tim (cc Stuart, Todd) on OpenMP Python dissemination for SC26
 
 ## 10/05/2026
