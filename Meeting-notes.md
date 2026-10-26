@@ -1,3 +1,26 @@
+## 10/26/2026
+
+### Attendees
+Todd, Stuart, Giorgis
+
+### Agenda/Minutes
+- PyOMP implementation with Intel intrinsics and support for Intel GPU is complete
+  - Intel-side is cleared out
+  - More time for the pyomp-oneapi package (oneAPI toolchain)
+- LLVM 23 and Intel GPU
+  - oneAPI backend
+- NVIDIA numba-cuda works towards MLIR
+  - numba.cuda deprecated in upstream numba
+  - how that affects pyomp
+- Packaging demo (OpenMP Python)
+  - WIP
+- Future steps
+  - caching
+  - how to grow
+    - benchmarking?
+
+=> Email chain with Tim (cc Stuart, Todd) on OpenMP Python dissemination for SC26
+
 ## 10/12/2026
 
 ### Attendees
